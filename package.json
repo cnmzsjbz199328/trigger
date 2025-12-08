@@ -1,0 +1,30 @@
+{
+  "name": "trigger-app",
+  "version": "1.0.0",
+  "description": "定时访问应用 - Cloudflare D1 + Workers + Pages",
+  "main": "src/index.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build": "tsc",
+    "start": "wrangler publish"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "d1",
+    "cron",
+    "scheduler"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "wrangler": "^3.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251205.0",
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
